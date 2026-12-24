@@ -99,7 +99,7 @@
 
 \resumeItemListStart
 \resumeItem{Developed a conversational \textbf{AI agent} for Ladder CDs and integrated it with the \textbf{React.js} chat interface, replacing a scripted workflow; showcased in product demonstrations to banks.}
-\resumeItem{Engineered the supporting backend service to calculate APYs and allocate deposits across products, with configurable products and APIs for each bank.}
+\resumeItem{Engineered its backend to calculate APYs and allocate deposits, with configurable products and APIs for each bank.}
 \resumeItem{Extracted the web chat from the Universal Banker codebase into a \textbf{standalone package}, enabling independent builds, testing and releases without rebuilding the host application.}
 \resumeItemListEnd
 
@@ -110,19 +110,28 @@
 \resumeSubHeadingListStart
 
 \resumeSubheading
-  {Vichaar: \textit{Full-Stack Blogging Platform}}{\href{https://github.com/priyanshukumarsinha/Vichaar}{\underline{GitHub}}}
-  {React.js, TypeScript, Hono, PostgreSQL, Cloudflare Workers}{May 2024 -- Mar. 2025}
+  {Vichaar: \textit{Full-Stack Blogging Platform}}{\href{https://vichaar-rose.vercel.app}{\underline{Live}} $|$ \href{https://github.com/priyanshukumarsinha/Vichaar}{\underline{GitHub}}}
+  {React.js, TypeScript, Hono, PostgreSQL, Cloudflare Workers, Vercel}{May 2024 -- Mar. 2025}
 
   \resumeItemListStart
-    \resumeItem{Developed a full-stack blogging platform with user authentication, rich-text editing, user profiles and a REST API built with \textbf{Hono}, \textbf{Prisma} and \textbf{PostgreSQL}; deployed on \textbf{Vercel} and \textbf{Cloudflare Workers}.}
+    \resumeItem{Built authentication, rich-text editing, user profiles and a REST API with \textbf{Hono}, \textbf{Prisma} and \textbf{PostgreSQL}.}
   \resumeItemListEnd
 
 \resumeSubheading
-  {SchedLang: \textit{Domain-Specific Scheduling Language}}{\href{https://github.com/priyanshukumarsinha/SchedLang}{\underline{GitHub}}}
-  {C++, Compiler Design, Recursive Descent Parsing}{Oct. 2025}
+  {SchedLang: \textit{Domain-Specific Scheduling Language}}{\href{https://priyanshukumarsinha.vercel.app/playground/\#schedlang}{\underline{Live}} $|$ \href{https://github.com/priyanshukumarsinha/SchedLang}{\underline{GitHub}}}
+  {C++, Compiler Design, Real-Time Scheduling, GitHub Actions}{2025 -- 2026}
 
   \resumeItemListStart
-    \resumeItem{Designed a domain-specific language for real-time task scheduling and implemented its lexer and \textbf{LL(1)} recursive descent parser in \textbf{C++}, including syntax tree generation and semantic validation of priorities and deadlines.}
+    \resumeItem{Designed a language for real-time tasks in \textbf{C++} with a hand-written lexer, \textbf{LL(1)} parser, syntax tree and validation.}
+    \resumeItem{Built a scheduler for \textbf{fixed-priority} and \textbf{earliest-deadline-first} execution, tested on 400 random programs in CI.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {HTTP Server: \textit{Multithreaded Web Server}}{\href{https://github.com/priyanshukumarsinha/HTTP-Server}{\underline{GitHub}}}
+  {C, POSIX Threads, Sockets, Docker}{2024 -- 2026}
+
+  \resumeItemListStart
+    \resumeItem{Built a \textbf{thread pool}, timeouts and path traversal protection; served 1,000 concurrent clients in a local load test.}
   \resumeItemListEnd
 
 \resumeSubHeadingListEnd

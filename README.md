@@ -2,9 +2,9 @@
 
 ## Hi There!!
 
-Hi, I’m Priyanshu Kumar Sinha, a full-stack developer from India, studying at Dayananda Sagar College of Engineering. I love digging into the fundamentals of computer science, currently building my own CPU with the nand2tetris tutorial and also building web apps that actually work.
+Hi, I’m Priyanshu Kumar Sinha, a full-stack developer from India and a graduate of Dayananda Sagar College of Engineering. I love digging into the fundamentals of computer science, currently building my own CPU with the nand2tetris tutorial and also building web apps that actually work.
 
-Currently I am *Software Engineer* at ***EdgeVerve Systems Ltd.***
+Currently I am a *Product Engineer* at ***EdgeVerve Systems Ltd.***
 
 When I’m not coding, I’m probably binge-watching shows, because debugging reality is harder than debugging code.
 
