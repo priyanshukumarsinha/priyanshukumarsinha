@@ -12,7 +12,7 @@ When I’m not coding, I’m probably binge-watching shows, because debugging re
 )
 
 ## Projects, i am currently working on
-- [My Portfolio Website](https://portfolio-theta-one-7ita1sr4zu.vercel.app)
+- [My Portfolio Website](https://priyanshukumarsinha.vercel.app)
 - Nand2Tetris CPU
 - [Vichaar | Blogging Platform](https://vichaar-rose.vercel.app)
 
@@ -23,4 +23,4 @@ When I’m not coding, I’m probably binge-watching shows, because debugging re
 [![My Skills](https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,nodejs,express,postgresql,mysql,mongodb,c,cpp,linux,ubuntu,bash,py,vscode,java,spring,prisma,latex,git,github,docker,figma,firebase,grafana,hibernate,md,maven,npm,postman,redux,regex,tailwind,vim,devto,cmake&perline=10)](https://skillicons.dev)
 
 ## Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](http://www.instagram.0xpks.site)  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshukumarsinha) [![Website](https://img.shields.io/badge/Portfolio-8A2BE2)](https://portfolio-theta-one-7ita1sr4zu.vercel.app) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](http://www.instagram.0xpks.site)  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyanshukumarsinha) [![Website](https://img.shields.io/badge/Portfolio-8A2BE2)](https://priyanshukumarsinha.vercel.app) 
