@@ -48,23 +48,23 @@
 
 \newcommand{\resumeSubheading}[4]{
   \vspace{-1pt}\item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
       \textbf{#1} & #2 \\
       \textit{\small#3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-5pt}
+    \end{tabular*}\par\vspace{-5pt}
 }
 
 % Second role at the same company
 \newcommand{\resumeRole}[2]{
   \vspace{2pt}\item[]
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
       \textit{\small#1} & \textit{\small #2} \\
-    \end{tabular*}\vspace{-5pt}
+    \end{tabular*}\par\vspace{-5pt}
 }
 
 \renewcommand{\labelitemii}{$\circ$}
 
-\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}, itemsep=3pt]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
 \newcommand{\resumeItemListStart}{\begin{itemize}}
 \newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
@@ -76,9 +76,8 @@
 
 %----------HEADING-----------------
 \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-  \textbf{\href{https://priyanshukumarsinha.vercel.app}{\Large Priyanshu Kumar Sinha}} & Email: \href{mailto:sinhapriyanshukumar05@gmail.com}{sinhapriyanshukumar05@gmail.com}\\
-  \href{https://priyanshukumarsinha.vercel.app}{Portfolio}, \href{https://github.com/priyanshukumarsinha}{GitHub}, \href{https://www.linkedin.com/in/priyanshukumarsinha}{LinkedIn} & Mobile: +91 98353 76997 \\
-  \href{https://leetcode.com/u/priyanshukumarsinha__/}{LeetCode (273 solved)}, \href{https://www.codechef.com/users/priyanshuk906}{CodeChef (1268)} & Bengaluru, India \\
+  \textbf{\href{https://priyanshukumarsinha.vercel.app}{\Large Priyanshu Kumar Sinha}} & \href{mailto:sinhapriyanshukumar05@gmail.com}{sinhapriyanshukumar05@gmail.com}\\
+  \href{https://www.linkedin.com/in/priyanshukumarsinha}{LinkedIn} $|$ \href{https://github.com/priyanshukumarsinha}{GitHub} $|$ \href{https://priyanshukumarsinha.vercel.app}{Portfolio} $|$ \href{https://leetcode.com/u/priyanshukumarsinha__/}{LeetCode} & +91 98353 76997 $|$ Bengaluru, India \\
 \end{tabular*}
 
 %-----------EXPERIENCE-----------------
@@ -86,22 +85,22 @@
 \resumeSubHeadingListStart
 
 \resumeSubheading
-{EdgeVerve Systems Limited (Infosys)}{Bengaluru, India}
+{EdgeVerve Systems Limited (An Infosys Company)}{Bengaluru, India}
 {Product Engineer}{Aug. 2026 -- Present}
 
 \resumeItemListStart
-\resumeItem{Built and deployed a \textbf{micro frontend} proof of concept that runs several front-end builds in one application on a shared BFF server and SDK. Users keep their context when switching, which my earlier plugin version lost.}
-\resumeItem{Built an \textbf{intent classification agent} for the \textbf{Finacle Universal Banker} chatbot. It reads the prompt, user role and customer context, then picks the right AI agent, replacing hand-written routing rules.}
-\resumeItem{Built a \textbf{RAG} assistant on a \textbf{Langflow} based platform that answers from documentation, source code and solved \textbf{Jira} tickets, so other front-end teams can fix known issues without my team's help. Available to 100+ people.}
-\resumeItem{Updated the chatbot to the \textbf{AG-UI} streaming format and configured \textbf{A2UI}, where an agent describes a layout and the chat renders it with existing front-end components.}
+\resumeItem{Developed and deployed a \textbf{micro frontend} proof of concept integrating multiple front-end applications on a shared BFF server and SDK, preserving user context and eliminating the page reloads of an earlier plugin-based design.}
+\resumeItem{Developed an \textbf{intent classification agent} for the \textbf{Finacle Universal Banker} chatbot that routes requests to specialized AI agents based on prompt, user role and customer context, replacing hard-coded routing logic.}
+\resumeItem{Built a \textbf{retrieval-augmented generation (RAG)} assistant on a \textbf{Langflow}-based platform using documentation, source code and resolved Jira tickets, giving front-end teams of 100+ members self-service support.}
+\resumeItem{Migrated the chatbot to the \textbf{AG-UI} event-streaming protocol and integrated \textbf{A2UI}, enabling AI agents to present interactive interfaces using existing front-end components.}
 \resumeItemListEnd
 
 \resumeRole{Product Engineer Intern}{Feb. 2026 -- July 2026}
 
 \resumeItemListStart
-\resumeItem{Built a conversational \textbf{AI agent} for Ladder CDs and connected it to the \textbf{React.js} chat interface, replacing a scripted flow. It was used in product demos to banks.}
-\resumeItem{Wrote its server, which calculates APYs and splits a deposit across products. Each bank can add its own products and APIs.}
-\resumeItem{Moved the web chat out of the Universal Banker codebase into a \textbf{standalone package}, so chat updates are built, tested and released without rebuilding the main application.}
+\resumeItem{Developed a conversational \textbf{AI agent} for Ladder CDs and integrated it with the \textbf{React.js} chat interface, replacing a scripted workflow; showcased in product demonstrations to banks.}
+\resumeItem{Engineered the supporting backend service to calculate APYs and allocate deposits across products, with configurable products and APIs for each bank.}
+\resumeItem{Extracted the web chat from the Universal Banker codebase into a \textbf{standalone package}, enabling independent builds, testing and releases without rebuilding the host application.}
 \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -115,7 +114,7 @@
   {React.js, TypeScript, Hono, PostgreSQL, Cloudflare Workers}{May 2024 -- Mar. 2025}
 
   \resumeItemListStart
-    \resumeItem{Built a blogging platform with sign-in, a rich-text editor, user profiles and a post feed, on a REST API using \textbf{Prisma} and \textbf{PostgreSQL}. Deployed on \textbf{Cloudflare Workers} and \textbf{Vercel}.}
+    \resumeItem{Developed a full-stack blogging platform with user authentication, rich-text editing, user profiles and a REST API built with \textbf{Hono}, \textbf{Prisma} and \textbf{PostgreSQL}; deployed on \textbf{Vercel} and \textbf{Cloudflare Workers}.}
   \resumeItemListEnd
 
 \resumeSubheading
@@ -123,7 +122,7 @@
   {C++, Compiler Design, Recursive Descent Parsing}{Oct. 2025}
 
   \resumeItemListStart
-    \resumeItem{Designed a small language for real-time tasks and wrote its lexer and \textbf{LL(1)} recursive descent parser in \textbf{C++}, with a syntax tree and semantic checks on priorities and deadlines.}
+    \resumeItem{Designed a domain-specific language for real-time task scheduling and implemented its lexer and \textbf{LL(1)} recursive descent parser in \textbf{C++}, including syntax tree generation and semantic validation of priorities and deadlines.}
   \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -141,9 +140,9 @@
 \begin{itemize}[itemsep=2pt, parsep=0pt, topsep=0pt]
 \small
 \item \textbf{Languages}: JavaScript, TypeScript, C++, C, Python
-\item \textbf{Frontend}: React.js, React Native, Next.js, Tailwind CSS, Redux, Zustand, Micro Frontends
+\item \textbf{Frontend}: React.js, React Native, Next.js, Micro Frontends, Tailwind CSS, Redux, Zustand
 \item \textbf{Backend \& APIs}: Node.js, Express.js, Hono, REST APIs, BFF Architecture
-\item \textbf{AI Engineering}: LangChain, Langflow, RAG, AI Agents, AG-UI, A2UI, Prompt Engineering
+\item \textbf{AI Engineering}: RAG, AI Agents, LangChain, Langflow, AG-UI, A2UI, Prompt Engineering
 \item \textbf{Databases \& Cloud}: PostgreSQL, MongoDB, Prisma ORM, Cloudflare Workers, Docker, Vercel
 \item \textbf{Tools}: Git, GitHub Actions, Node-RED, Mocha.js, Firebase
 \end{itemize}
@@ -152,10 +151,10 @@
 \section{Achievements}
 \begin{itemize}[itemsep=2pt, parsep=0pt, topsep=0pt]
 \small
-\item Received the \textbf{GEM award} at EdgeVerve Systems for my internship, 2026.
-\item Finished in the \textbf{top 5 of 35 teams} at Hack-o-Rama 2024.
-\item Presented \textbf{RainCheck}, a rainwater harvesting feasibility tool, at the \textbf{DSI-DMMES 2026} international conference.
-\item Co-authored a \href{https://ijrpr.com/uploads/V5ISSUE7/IJRPR31827.pdf}{\underline{published survey of modern JavaScript frameworks and libraries}} (IJRPR, July 2024).
+\item Received the \textbf{GEM Award} at EdgeVerve Systems for internship contributions (2026).
+\item Placed among the \textbf{top 5 of 35 teams} at Hack-o-Rama 2024.
+\item Presented \textbf{RainCheck}, a rainwater harvesting feasibility tool, at the \textbf{DSI-DMMES 2026} International Conference.
+\item Co-authored a \href{https://ijrpr.com/uploads/V5ISSUE7/IJRPR31827.pdf}{\underline{survey of modern JavaScript frameworks and libraries}}, published in IJRPR (July 2024).
 \end{itemize}
 
 \end{document}
